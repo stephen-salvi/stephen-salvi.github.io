@@ -9,6 +9,13 @@
   description: An ESP32-based flight information display using a HUB75 LED matrix.
   details: Development includes display firmware, power distribution, network connectivity and flight-data integration.
 
+- folder: fea
+  title: Finite Element Analysis
+  category: Simulation · Solid mechanics
+  description: Mechanical simulation work using COMSOL to explore loads, displacement and reaction forces.
+  details: Project documentation can include geometry, mesh, boundary conditions and simulation results.
+  cover: TrussWIDE.JPG
+
 - folder: kettle
   title: Smart Kettle Controller
   category: Embedded systems · Controls
@@ -21,9 +28,4 @@
   description: Tensile-test data analysis for polymer samples, including stress–strain behavior.
   details: The analysis considers Young's modulus, 0.2% offset yield stress and ultimate tensile stress.
 
-- folder: fea
-  title: Finite Element Analysis
-  category: Simulation · Solid mechanics
-  description: Mechanical simulation work using COMSOL to explore loads, displacement and reaction forces.
-  details: Project documentation can include geometry, mesh, boundary conditions and simulation results.
-  cover: TrussWIDE.JPG
+

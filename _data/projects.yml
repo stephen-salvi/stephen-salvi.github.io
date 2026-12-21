@@ -1,0 +1,29 @@
+# Each folder matches images/<folder>/; upload photos there.
+# Photos are automatically sorted by filename (01-cover.jpg, 02-detail.jpg, etc.).
+# Optional cover: exact filename to show first, overriding alphabetical order.
+# Add another project by copying an entry and changing its fields.
+
+- folder: flightwatch
+  title: FlightWatch LED Display
+  category: Embedded systems · Electronics
+  description: An ESP32-based flight information display using a HUB75 LED matrix.
+  details: Development includes display firmware, power distribution, network connectivity and flight-data integration.
+
+- folder: kettle
+  title: Smart Kettle Controller
+  category: Embedded systems · Controls
+  description: An ESP32 temperature-monitoring and control project with a web interface.
+  details: The project explores asynchronous sensor polling, configurable target temperatures and device communication.
+
+- folder: materials
+  title: Materials Testing & Analysis
+  category: Materials · Experimental analysis
+  description: Tensile-test data analysis for polymer samples, including stress–strain behavior.
+  details: The analysis considers Young's modulus, 0.2% offset yield stress and ultimate tensile stress.
+
+- folder: fea
+  title: Finite Element Analysis
+  category: Simulation · Solid mechanics
+  description: Mechanical simulation work using COMSOL to explore loads, displacement and reaction forces.
+  details: Project documentation can include geometry, mesh, boundary conditions and simulation results.
+  cover: TrussWIDE.JPG

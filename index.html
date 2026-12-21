@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!doctype html>
 <html lang="en">
 <head>
@@ -7,6 +10,9 @@
 <title>Stephen Salvi | Engineering Portfolio</title>
 <style>
 :root{color-scheme:light;--navy:#12283d;--blue:#1c5377;--muted:#536575;--line:#dce4e9;--paper:#f6f8fa}*{box-sizing:border-box}body{margin:0;color:var(--navy);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:white;line-height:1.6}a{color:var(--blue);text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1687ad;outline-offset:4px}.wrap{max-width:1120px;margin:auto;padding:0 28px}header{border-bottom:1px solid var(--line)}header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:20px;padding-bottom:20px}header a{font-weight:650;text-decoration:none;color:var(--navy)}.brand{font-size:1.2rem;letter-spacing:-.03em}nav{display:flex;gap:24px}.hero{padding:76px 0 60px;background:linear-gradient(110deg,#eff5f8,#fff 75%);border-bottom:1px solid var(--line)}.eyebrow{color:var(--blue);font-weight:700;font-size:.9rem;letter-spacing:.07em;text-transform:uppercase}h1{font-size:clamp(2.6rem,7vw,4.4rem);line-height:1.08;letter-spacing:-.055em;margin:12px 0 20px}h2{font-size:2rem;letter-spacing:-.035em;line-height:1.2;margin:0 0 12px}h3{font-size:1.35rem;line-height:1.3;margin:6px 0 10px}p{margin:0 0 16px}.hero p{max-width:650px;color:var(--muted);font-size:1.15rem}.cta{display:inline-block;background:var(--navy);color:white;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:650;margin-top:8px}main section{padding:54px 0}.section-head{margin-bottom:25px}.section-head p,.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.project{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}.project-body{padding:22px}.photo{position:relative;display:grid;place-items:center;background:var(--paper);aspect-ratio:16/10;border-bottom:1px solid var(--line);overflow:hidden}.placeholder{display:flex;flex-direction:column;align-items:center;text-align:center;gap:9px;color:#627484;font-size:.9rem;padding:12px}.placeholder span:first-child{font-size:2rem;color:#7893a4}.photo img{position:absolute;width:100%;height:100%;object-fit:cover;cursor:zoom-in}.photo img[hidden]{display:none}.tags{font-size:.8rem;color:var(--blue);font-weight:700;letter-spacing:.02em}.project p{color:var(--muted)}details{border-top:1px solid var(--line);margin-top:18px;padding-top:14px}summary{cursor:pointer;font-weight:650;color:var(--blue)}details p{margin-top:12px}.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.more img{width:100%;aspect-ratio:4/3;object-fit:cover;cursor:zoom-in;border-radius:5px}.about{border-top:1px solid var(--line);max-width:100%}.about p{max-width:750px;color:var(--muted)}footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}dialog{border:0;border-radius:10px;max-width:95vw;max-height:95vh;padding:14px;background:#fff}dialog::backdrop{background:#101c29d9}dialog img{display:block;max-height:80vh;max-width:88vw;object-fit:contain}dialog button{display:block;margin:0 0 10px auto;border:1px solid var(--line);border-radius:5px;background:white;padding:8px 13px;cursor:pointer;font:inherit}@media(max-width:700px){.wrap{padding-left:20px;padding-right:20px}.grid{grid-template-columns:1fr}.hero{padding:54px 0 40px}main section{padding:38px 0}header .wrap{gap:10px}nav{gap:12px}.brand{font-size:1rem}nav a{font-size:.9rem}}
+
+/* Image carousel */
+[hidden]{display:none!important}.photo-view{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:var(--paper);cursor:zoom-in}.photo-view img{position:static;display:block;width:100%;height:100%;object-fit:contain}.photo-view:focus-visible{outline-offset:-5px}.photo-nav{position:absolute;z-index:2;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:44px;height:44px;background:#12283de8;color:white;border:1px solid #ffffff80;border-radius:50%;font-size:1.6rem;line-height:1;cursor:pointer;box-shadow:0 2px 8px #0002}.photo-nav:hover{background:#1c5377}.photo-nav.prev{left:12px}.photo-nav.next{right:12px}.photo-count{position:absolute;z-index:2;bottom:12px;left:50%;transform:translateX(-50%);background:#12283de8;color:white;border-radius:20px;padding:4px 12px;font-size:.85rem;font-weight:650;pointer-events:none}.photo-view:focus-visible,.photo-nav:focus-visible{outline:3px solid #1687ad;outline-offset:3px}
 </style>
 </head>
 <body>
@@ -17,18 +23,44 @@
 <footer><div class="wrap"><span>Stephen Salvi · Engineering Portfolio</span><a href="#">Back to top</a></div></footer>
 <dialog id="viewer"><button type="button" id="close">Close</button><img id="full" alt=""></dialog>
 <script>
-// EDIT YOUR PROJECTS HERE. Upload photos to images/<project folder>/ and use the exact filenames below.
-// Each project may have any number of images. The first photo is the cover. Missing photos are hidden.
-const projects = [
- {title:"FlightWatch LED Display",category:"Embedded systems · Electronics",description:"An ESP32-based flight information display using a HUB75 LED matrix.",details:"Development includes display firmware, power distribution, network connectivity and flight-data integration.",images:["images/flightwatch/cover.jpg","images/flightwatch/build.jpg","images/flightwatch/detail.jpg"]},
- {title:"Smart Kettle Controller",category:"Embedded systems · Controls",description:"An ESP32 temperature-monitoring and control project with a web interface.",details:"The project explores asynchronous sensor polling, configurable target temperatures and device communication.",images:["images/kettle/cover.jpg","images/kettle/build.jpg","images/kettle/detail.jpg"]},
- {title:"Materials Testing & Analysis",category:"Materials · Experimental analysis",description:"Tensile-test data analysis for polymer samples, including stress–strain behavior.",details:"The analysis considers Young's modulus, 0.2% offset yield stress and ultimate tensile stress.",images:["images/materials/cover.jpg","images/materials/test.jpg","images/materials/results.jpg"]},
- {title:"Finite Element Analysis",category:"Simulation · Solid mechanics",description:"Mechanical simulation work using COMSOL to explore loads, displacement and reaction forces.",details:"Project documentation can include geometry, mesh, boundary conditions and simulation results.",images:["images/fea/TrussWIDE.JPG","images/fea/TrussSIDE.JPG"]}
-];
-const gallery=document.getElementById('gallery'),viewer=document.getElementById('viewer'),full=document.getElementById('full');
+// Project metadata lives in _data/projects.yml. GitHub Pages discovers photographs at build time.
+const projects = {{ site.data.projects | jsonify }};
+const staticFiles = {{ site.static_files | map: "path" | jsonify }};
+const gallery=document.getElementById('gallery'), viewer=document.getElementById('viewer'), full=document.getElementById('full');
 function el(tag,cls,text){const node=document.createElement(tag);if(cls)node.className=cls;if(text)node.textContent=text;return node;}
-function photo(src,alt){const img=el('img');img.alt=alt;img.hidden=true;img.addEventListener('load',()=>{img.hidden=false;const placeholder=img.parentElement?.querySelector('.placeholder');if(placeholder)placeholder.style.display='none';});img.addEventListener('error',()=>img.hidden=true);img.tabIndex=0;img.setAttribute('role','button');img.setAttribute('aria-label','Enlarge '+alt);const open=()=>{full.src=src;full.alt=alt;viewer.showModal()};img.addEventListener('click',open);img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});img.src=src;return img;}
-projects.forEach(p=>{const article=el('article','project'),cover=el('div','photo'),blank=el('div','placeholder');blank.append(el('span','','▧'),el('span','','Project photographs coming soon'));cover.append(blank);if(p.images.length)cover.append(photo(p.images[0],p.title+' overview'));const body=el('div','project-body');body.append(el('div','tags',p.category),el('h3','',p.title),el('p','',p.description));const details=el('details');details.append(el('summary','','Project details'),el('p','',p.details));const extra=el('div','more');p.images.slice(1).forEach((src,i)=>extra.append(photo(src,p.title+' detail '+(i+1))));details.append(extra);body.append(details);article.append(cover,body);gallery.append(article)});
+function getImages(project){
+  const prefix='/images/'+project.folder+'/';
+  const paths=staticFiles.filter(path=>path.startsWith(prefix)&&/\.(jpg|jpeg|png|webp|gif|avif)$/i.test(path)&&!path.slice(prefix.length).includes('/'));
+  paths.sort((a,b)=>a.localeCompare(b,undefined,{numeric:true,sensitivity:'base'}));
+  const cover=paths.indexOf(prefix+project.cover);
+  if(cover>0)paths.unshift(paths.splice(cover,1)[0]);
+  return paths.map(path=>path.split('/').map(encodeURIComponent).join('/'));
+}
+function makeCarousel(project){
+  const paths=getImages(project), n=paths.length; let active=0;
+  const box=el('div','photo'); box.setAttribute('role','group');box.setAttribute('aria-label',project.title+' photo gallery');
+  const blank=el('div','placeholder'), icon=el('span','','▧'), placeholderText=el('span','','Project photographs coming soon');blank.append(icon,placeholderText);box.append(blank);
+  if(!n)return box;
+  const imageButton=el('button','photo-view'); imageButton.type='button'; imageButton.hidden=true;
+  const img=el('img');imageButton.append(img);box.append(imageButton);
+  const prev=el('button','photo-nav prev','‹'), next=el('button','photo-nav next','›'), counter=el('span','photo-count');
+  prev.type=next.type='button';prev.setAttribute('aria-label','Previous photograph of '+project.title);next.setAttribute('aria-label','Next photograph of '+project.title);counter.setAttribute('aria-live','polite');
+  if(n>1)box.append(prev,next,counter);
+  function show(index){
+    active=(index+n)%n; const label=project.title+' photograph '+(active+1)+' of '+n;
+    imageButton.hidden=true;blank.hidden=false;placeholderText.textContent='Loading photograph…';
+    img.alt=label;imageButton.setAttribute('aria-label','Enlarge '+label);counter.textContent=(active+1)+' / '+n;
+    img.src=paths[active];
+    if(img.complete&&img.naturalWidth){imageButton.hidden=false;blank.hidden=true;}
+  }
+  img.addEventListener('load',()=>{imageButton.hidden=false;blank.hidden=true;});
+  img.addEventListener('error',()=>{imageButton.hidden=true;blank.hidden=false;placeholderText.textContent='Photograph unavailable';});
+  imageButton.addEventListener('click',()=>{full.src=paths[active];full.alt=img.alt;viewer.showModal();});
+  prev.addEventListener('click',()=>show(active-1));next.addEventListener('click',()=>show(active+1));
+  box.addEventListener('keydown',e=>{if(n<2)return;if(e.key==='ArrowLeft'){e.preventDefault();show(active-1);prev.focus();}if(e.key==='ArrowRight'){e.preventDefault();show(active+1);next.focus();}});
+  show(0);return box;
+}
+projects.forEach(p=>{const article=el('article','project'),body=el('div','project-body');body.append(el('div','tags',p.category),el('h3','',p.title),el('p','',p.description));if(p.details){const details=el('details');details.append(el('summary','','Project details'),el('p','',p.details));body.append(details);}article.append(makeCarousel(p),body);gallery.append(article);});
 document.getElementById('close').addEventListener('click',()=>viewer.close());viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close()});
 </script>
 </body></html>
